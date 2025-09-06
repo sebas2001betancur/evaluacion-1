@@ -1,0 +1,84 @@
+.container {
+  width: 60%;
+  height: 90%;
+  background-color: aqua;
+  border-radius: 16px;
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  justify-content: center;
+}
+
+.hijoE {
+  width: 20%;
+  height: 100%;
+  background-color: darksalmon; 
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.derecha {
+  width: 78%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fila-superior {
+  display: flex;
+  gap: 30%;
+  height: 35%;
+  width: 100%;
+}
+
+.hijoC {
+  flex: 1;
+  background-color: darksalmon;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hijoD {
+  flex: 1;
+  background-color: darksalmon; 
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hijoB {
+  height: 35%;
+  background-color: darksalmon;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hijoA {
+  height: 28%;
+  background-color: #f4b49e;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 10px;
+}
+
+.letra {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.hijoA .letra {
+  text-align: right;
+  width: 50%;
+  padding-right: 20px;
+}
